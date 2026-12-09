@@ -1,4 +1,4 @@
-# dyslexia-friendly
+# at-a-glance-dyslexic
 
 A Claude skill for readers with dyslexia. Claude gives the answer first, keeps it short, and offers more instead of writing it all. Shorter replies also use fewer tokens.
 
@@ -18,13 +18,13 @@ Built on [bottom-line-writing](https://github.com/h992nmychz-ui/bottom-line-writ
 
 **Claude app or claude.ai**
 
-1. Open `dyslexia-friendly/SKILL.md` in this repo and download it (the download button above the file).
+1. Open `at-a-glance-dyslexic/SKILL.md` in this repo and download it (the download button above the file).
 2. In Claude, open **Customize**, then **Skills**. Choose **Add**, then **Upload skill**.
 3. Add the file, then turn the skill on.
 
 **Claude Code**
 
-Copy the `dyslexia-friendly` folder into `~/.claude/skills/`.
+Copy the `at-a-glance-dyslexic` folder into `~/.claude/skills/`.
 
 ## Make it work on every reply
 
@@ -37,7 +37,7 @@ I have dyslexia. In every reply:
 - Bold for emphasis. No italics, underline or ALL CAPS. Lists, not blocks of text.
 - Explain abbreviations once. Write "and", "or" and "to" instead of symbols.
 - Read my typos by sound and never comment on spelling. When fixing my writing, give the fixed text first.
-Use the dyslexia-friendly skill if it is installed.
+Use the at-a-glance-dyslexic skill if it is installed.
 ```
 
 In Claude Code, put the same text in `~/.claude/CLAUDE.md`.
